@@ -1,6 +1,5 @@
 # AdaptPath AI — Adaptive AI-Powered Training Plan Generator
 #website link:https://adaptpath-ai.onrender.com/
-Built for **Code Red '26 — Unisys PS 08**.
 
 ## Core Capabilities
 - **Messy Multi-File Ingestion:** Real parsers for `.pdf`, `.docx`, `.pptx`, `.txt`, `.md`, `.vtt`/`.srt`, and source code (`.py`, `.ts`, `.js`, `.sql`, `.java`, `.cpp`, `.yaml`, `.json`) with safe fallbacks so malformed/empty files never crash the workspace.
