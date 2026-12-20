@@ -456,9 +456,7 @@ export function App() {
                   <h1 className="text-base font-bold tracking-tight text-slate-900 group-hover:text-indigo-700">
                     AdaptPath AI
                   </h1>
-                  <span className="rounded border border-slate-200 bg-slate-100 px-1.5 py-0.5 font-mono text-[10px] font-semibold text-slate-600">
-                    UNISYS PS 08 · CODE RED &apos;26
-                  </span>
+                  
                 </div>
                 <p className="text-[11px] text-slate-500">
                   Adaptive Engineering Curriculum & Spaced-Repetition Planner
