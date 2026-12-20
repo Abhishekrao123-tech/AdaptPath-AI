@@ -168,9 +168,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onLaunch }) => {
                 <span className="text-base font-bold tracking-tight text-slate-900 sm:text-lg">
                   AdaptPath AI
                 </span>
-                <span className="hidden items-center rounded-md border border-slate-200 bg-slate-100 px-2 py-0.5 font-mono text-[10px] font-semibold uppercase tracking-wider text-slate-700 sm:inline-flex">
-                  UNISYS PS 08 · CODE RED &apos;26
-                </span>
+                
               </div>
               <span className="hidden text-[11px] text-slate-600 md:block">
                 Adaptive Engineering Curriculum &amp; Spaced-Repetition Planner
@@ -836,9 +834,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onLaunch }) => {
               Adaptive Engineering Curriculum &amp; Spaced-Repetition Planner
             </span>
           </div>
-          <div className="font-mono text-slate-500">
-            UNISYS PS 08 · CODE RED &apos;26
-          </div>
+          
         </div>
       </footer>
     </div>
