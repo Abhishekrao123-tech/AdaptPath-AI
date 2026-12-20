@@ -1,7 +1,7 @@
 {
   "name": "adaptpath-ai",
   "version": "1.0.0",
-  "description": "AdaptPath AI — Adaptive AI-Powered Training Plan Generator (Code Red '26 — Unisys PS 08)",
+  "description": "AdaptPath AI — Adaptive AI-Powered Training Plan Generator",
   "type": "module",
   "scripts": {
     "dev": "concurrently -k -n api,web -c cyan,green \"tsx watch server/index.ts\" \"vite\"",
